@@ -537,7 +537,6 @@ export const projects: Project[] = [
     tags: ["Electron", "SolidJS", "TypeScript", "Bun", "Chrome Extension (MV3)", "OpenCode", "Privacy"],
     category: "Productivity Tools",
     link: "https://github.com/MinThu63/CustomizedOpenCode",
-    internship: true,
     process:
       "Started from the company need: AI agents without work flowing through public services, shared know-how instead of repeated prompts, and a tool that feels like the company's own. Rather than forking OpenCode, I kept the change small: new files placed at their upstream paths plus one patch file for edits to existing ones, with the sign-in gate touching upstream in only 3 lines. Flipped upstream network features from opt-out to opt-in with flags, wrote the sign-in session logic and the disableStream provider wrapper as typed, schema-parsed modules with unit tests, and built browser control as a separate pair of processes (a Bun relay on port 8790 and an MV3 extension) with one file per agent tool. Generated the icon set from one image with a script and gave the app its own ID and data folder. Documented the known limits openly, such as unverified credentials and unauthenticated browser control, and put the fixes on the roadmap.",
     whatILearned:
