@@ -11,6 +11,7 @@ function ProjectCard({
   demo,
   team,
   school,
+  internship,
   inProgress,
   partnerLink,
   label,
@@ -41,6 +42,11 @@ function ProjectCard({
         {school && (
           <span className="inline-block rounded-full bg-purple-500/10 px-2.5 py-0.5 text-xs font-medium text-purple-600">
             School
+          </span>
+        )}
+        {internship && (
+          <span className="inline-block rounded-full bg-teal-500/10 px-2.5 py-0.5 text-xs font-medium text-teal-600">
+            Internship
           </span>
         )}
       </div>

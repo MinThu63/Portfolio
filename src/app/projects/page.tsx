@@ -62,6 +62,16 @@ export default function ProjectsPage() {
                 <span className="inline-block rounded-full bg-blue-600/10 px-3 py-0.5 text-xs font-medium text-blue-600">
                   {project.category}
                 </span>
+                {project.label && (
+                  <span className="inline-block rounded-full bg-red-500/10 px-2.5 py-0.5 text-xs font-bold text-red-600">
+                    {project.label}
+                  </span>
+                )}
+                {project.internship && (
+                  <span className="inline-block rounded-full bg-teal-500/10 px-2.5 py-0.5 text-xs font-medium text-teal-600">
+                    Internship
+                  </span>
+                )}
                 {project.inProgress && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-green-500/10 px-2.5 py-0.5 text-xs font-semibold text-green-600">
                     In Progress

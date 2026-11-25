@@ -432,6 +432,7 @@ export interface Project {
   label?: string;
   team?: boolean;
   school?: boolean;
+  internship?: boolean;
   teamRole?: string;
   featured?: boolean;
   inProgress?: boolean;
@@ -469,6 +470,7 @@ export const projects: Project[] = [
     link: "https://github.com/MinThu63/TrustBuddy",
     demo: "https://minthu63.github.io/TrustBuddy/",
     featured: true,
+    school: true,
     team: true,
     teamRole:
       "Team Leader — built the main n8n workflow (ingestion + detection), set up Pinecone RAG pipeline, implemented frontend-backend webhook integration, Monthly Report workflow, Code node for entity extraction and Google Sheets logging, coordinated the team, and managed project documentation and submission.",
@@ -484,6 +486,7 @@ export const projects: Project[] = [
     tags: ["Python", "PyTorch", "Transformers", "LoRA / PEFT", "Qwen3.5-2B", "Model Evaluation", "Synthetic Data"],
     category: "AI & Machine Learning",
     link: "https://github.com/MinThu63/confidentiality-router",
+    internship: true,
     process:
       "Started as a six-route task router (coding, formatting, reasoning and so on), then reframed the problem as a trust boundary with three destinations once it was clear the real requirement was confidentiality, not task type. Built the training data myself from matched sensitive and harmless pairs across 8 departments and 3 payload shapes (about 2,700 unique phrasings), so that mentioning money was never enough to trigger a label. Fine-tuned an open-source decision model with a rank-48 LoRA adapter and a pointer head over 13 numbered training runs, keeping the failed runs in the log. Fitted one temperature and one guard threshold (0.70) after training, then checked every run against 7 evaluation sets, including a holdout written only after the model was frozen and a contamination check against every earlier dataset. Packaged a handover with pinned runtime, checksums, reproduction scripts and a real-traffic testing protocol.",
     whatILearned:
@@ -496,6 +499,7 @@ export const projects: Project[] = [
     tags: ["Lark / Feishu", "AI Agent", "Wiki Search", "Cited Answers", "Evaluation", "Internship"],
     category: "AI & Machine Learning",
     link: "https://github.com/MinThu63/LarkHermes",
+    internship: true,
     process:
       "Started from a team problem: knowledge sat in a wiki that was slow to search and easy to misremember. My first version was a hand-built bot that went through several rewrites, so I replaced it with a declarative agent profile on a native chat gateway. Split the work into two steps: one step finds the right wiki pages and the model only writes the answer, which made it easier to debug and benchmark and needed no vector database. Added a relevance check so non-wiki questions get a general answer with no wiki links, and a keyword search fallback if that check is unavailable. Set up a daily refresh so search runs on a local copy of the wiki, where an empty refresh keeps the last good copy. When the team rejected plain link dumps, I reworked answers to be conversational with sources. Built a five-layer offline evaluation (turn logs, metrics, weekly human review, failure labels with a fixed benchmark, and a fix list) that reads only the saved conversation log, so the live assistant carries no extra code. Feedback is a single thumbs-down reaction, with no form.",
     whatILearned:
@@ -508,6 +512,7 @@ export const projects: Project[] = [
     tags: ["n8n", "Amazon Bedrock", "JavaScript", "Amazon S3", "Prompt Engineering", "LLM Evaluation"],
     category: "AI & Machine Learning",
     link: "https://github.com/MinThu63/AgentReview-showcase",
+    internship: true,
     process:
       "Built the orchestrator workflow and three reusable sub-workflows, each with one job and testable on its own: two scoring evaluators and a list-grounded check, plus a shared cached lookup. Designed the scoring prompts and output schemas, and wrote the JavaScript validation that caps scores, applies special-case rules and always computes the total in code. Tested in three phases: 24 synthetic tickets (accuracy 79% to 100%), 88 real anonymised tickets in 12 languages (95% to 99%), then 172 real English tickets on a model about 20 times faster (97%). Every round followed the same loop: run all tickets, compare to the expected result, find whether the model or a rule caused the miss, fix, and rerun. Later runs were paced one ticket at a time with automatic stop rules so tests could not overload shared services.",
     whatILearned:
@@ -532,6 +537,7 @@ export const projects: Project[] = [
     tags: ["Electron", "SolidJS", "TypeScript", "Bun", "Chrome Extension (MV3)", "OpenCode", "Privacy"],
     category: "Productivity Tools",
     link: "https://github.com/MinThu63/CustomizedOpenCode",
+    internship: true,
     process:
       "Started from the company need: AI agents without work flowing through public services, shared know-how instead of repeated prompts, and a tool that feels like the company's own. Rather than forking OpenCode, I kept the change small: new files placed at their upstream paths plus one patch file for edits to existing ones, with the sign-in gate touching upstream in only 3 lines. Flipped upstream network features from opt-out to opt-in with flags, wrote the sign-in session logic and the disableStream provider wrapper as typed, schema-parsed modules with unit tests, and built browser control as a separate pair of processes (a Bun relay on port 8790 and an MV3 extension) with one file per agent tool. Generated the icon set from one image with a script and gave the app its own ID and data folder. Documented the known limits openly, such as unverified credentials and unauthenticated browser control, and put the fixes on the roadmap.",
     whatILearned:
