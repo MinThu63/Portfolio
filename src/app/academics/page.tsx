@@ -72,7 +72,7 @@ export default function AcademicsPage() {
         Unofficial Statement of Results
       </h1>
       <p className="mt-2 text-foreground/60">
-        Republic Polytechnic — Diploma in Information Technology
+        Republic Polytechnic — Diploma in Financial Technology
       </p>
 
       <div className="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue-600/10 px-4 py-2 text-sm font-medium text-blue-600">

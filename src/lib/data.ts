@@ -9,7 +9,7 @@ export const personalInfo = {
   personal: "",
   cta: "Open to internship opportunities in AI, software development, or fintech. Let's connect.",
   currentlyLearning:
-    "Leading my FYP team with Green Link Digital Bank, competing in RobotX Challenge 2026, Whitehacks 2026 CTF, PolyFinTech100 Hackathon 2026, and Microsoft Agents League Hackathon, and building AI strategy blueprints for the IMDA × Google challenge.",
+    "Interning as an Agentic AI Developer at Creative Technology, leading my FYP team with Green Link Digital Bank, competing in RobotX Challenge 2026, Whitehacks 2026 CTF, PolyFinTech100 Hackathon 2026, and Microsoft Agents League Hackathon, and building AI strategy blueprints for the IMDA × Google challenge.",
 };
 
 export interface Skill {
@@ -883,6 +883,15 @@ export interface WorkExperience {
 }
 
 export const workExperiences: WorkExperience[] = [
+  {
+    title: "Agentic AI Developer Intern",
+    company: "Creative Technology",
+    type: "Internship",
+    startDate: "9 Jul 2026",
+    endDate: "22 Jan 2027 (ongoing)",
+    description:
+      "6-month internship attached to a senior developer, supporting live projects: debugging, optimising workflows and developing AI agents.",
+  },
   {
     title: "Restaurant Server",
     company: "EN Group (Singapore) — Wa-EN & Ka-EN outlets",
